@@ -1,1 +1,0 @@
-[pnmc's time Petri net firing rule](https://gist.github.com/ahamez/468b7bb76c8cfc76caed) (sort of)
